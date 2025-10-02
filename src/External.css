@@ -1,0 +1,18 @@
+#hi{
+    background-color: skyblue;
+    color: green;
+    width: 400px;
+    text-align: left;
+    margin-bottom: 20px;
+    padding: 8px;
+}
+
+#how{
+    background-color: pink;
+    color: blue;
+    width: 400px;
+    text-align: left;
+    font-family: serif;
+    font-size: 20px;
+    padding: 8px;
+}
